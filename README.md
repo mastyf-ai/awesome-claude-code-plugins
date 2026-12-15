@@ -366,6 +366,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [web-security-guard](./plugins/web-security-guard)
 - [supply-chain-gate](./plugins/supply-chain-gate)
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
+- [mastyf-foresight](https://github.com/mastyf-ai/claude-plugins) - PreToolUse hook that asks Foresight-L (a 1.7B action-judging model) about every tool call before it runs, using your request and what the session has read (including instructions planted in files or tool results). Shadow mode by default; enforce mode denies blocked calls and asks you about held ones. `/plugin marketplace add mastyf-ai/claude-plugins`
 
 ### MCP Servers
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) — Local-first Work Model MCP server and Claude Code/Codex/OpenCode plugin. Tools: `acc_retrieve`, `acc_act`; official registry `io.github.maxbaluev/accint`.
